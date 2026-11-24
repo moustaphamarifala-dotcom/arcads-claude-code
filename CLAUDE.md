@@ -5,6 +5,11 @@
 - **API:** Arcads external API (`https://external-api.arcads.ai`).
 - **Auth:** HTTP Basic via `ARCADS_BASIC_AUTH` or `ARCADS_API_KEY`. Setup check: `./scripts/check-arcads-env.sh`.
 - **Skill:** `.claude/skills/arcads-external-api/SKILL.md` for API calls, prompts, and polling.
+- **Créas UGC vidéo :** `.claude/skills/arcads-ugc/SKILL.md` — porte d'entrée pour toute demande de
+  vidéo UGC (brief → jeu d'annonces testées). Choisit la route (Seedance 2.0 face caméra, produit en
+  main en deux étapes, ambassadeur IA récurrent, script lip-sync), écrit les accroches depuis
+  `skills/arcads-ugc/prompting/hook-angles.md`, puis délègue le prompt craft à la bibliothèque de
+  `arcads-external-api`. Skill écrite ici, absente du pack amont.
 - **YouTube thumbnails:** `.claude/skills/generate-youtube-thumbnail/SKILL.md` (uses the Nano Banana 2 image endpoint via Arcads).
 - **Image-ad ecosystem (Meta image creatives):** read `shared/skills/image-ad-prompting/OVERVIEW.md` FIRST. Three skills (`chatgpt-image-ad`, `nano-banana-image-ad`, `image-ad-clone`) + a shared 37-template prompt library. The `image-ad-clone` skill asks which backend to validate against at Phase 1, so generic "clone this ad" prompts route correctly. Output is image files; Meta upload is the separate `meta-ad-builder` skill.
 - **Cost disclosure:** Always present credit totals as **estimates** — Arcads has no billing endpoint. Tell the user to confirm exact pricing in the Arcads platform.
