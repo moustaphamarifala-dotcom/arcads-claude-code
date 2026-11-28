@@ -12,6 +12,17 @@
   `arcads-external-api`. Skill écrite ici, absente du pack amont.
 - **YouTube thumbnails:** `.claude/skills/generate-youtube-thumbnail/SKILL.md` (uses the Nano Banana 2 image endpoint via Arcads).
 - **Image-ad ecosystem (Meta image creatives):** read `shared/skills/image-ad-prompting/OVERVIEW.md` FIRST. Three skills (`chatgpt-image-ad`, `nano-banana-image-ad`, `image-ad-clone`) + a shared 37-template prompt library. The `image-ad-clone` skill asks which backend to validate against at Phase 1, so generic "clone this ad" prompts route correctly. Output is image files; Meta upload is the separate `meta-ad-builder` skill.
+- **Skills métier BMF qui appellent des connecteurs :** trois skills écrites ici, hors pack amont,
+  qui **agissent** via les connecteurs branchés au lieu de seulement conseiller — les 102 skills
+  `anthropic-skills:bmf-*` n'en appellent aucun.
+  - `bmf-programmer-metricool` — crée réellement les publications programmées (Metricool,
+    `blogId` 7337860, fuseau Africa/Ouagadougou). Confirmation obligatoire avant la mise en file ;
+    `media` n'accepte que des URL publiques, donc un fichier produit en session ne peut pas être
+    programmé tel quel.
+  - `bmf-veille-outliers` — cherche les vidéos qui surperforment dans le créneau via vidIQ
+    (payant, ~5 crédits par appel : annoncer le total avant), avec replis Firecrawl / Apify.
+  - `bmf-publier-maintenant` — sort un post publiable en moins de 15 min depuis un actif existant,
+    sans tournage ni outil payant. Contre l'arrêt de publication.
 - **Cost disclosure:** Always present credit totals as **estimates** — Arcads has no billing endpoint. Tell the user to confirm exact pricing in the Arcads platform.
 - **Logging:** Log every generation call to `logs/arcads-api.jsonl`.
 - **Sans clé Arcads :** l'API Arcads est payante. Pour les créas **image** uniquement, `./scripts/generate-image-ad-gemini.py` rejoue la bibliothèque de 37 templates (`shared/skills/image-ad-prompting/prompting/prompt-library.md`) sur l'API Gemini avec `GOOGLE_API_KEY` (quota gratuit). Mêmes garde-fous que les skills Arcads. Aucune route gratuite n'existe pour la vidéo — ne pas en promettre une.
