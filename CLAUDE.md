@@ -23,6 +23,16 @@
     (payant, ~5 crédits par appel : annoncer le total avant), avec replis Firecrawl / Apify.
   - `bmf-publier-maintenant` — sort un post publiable en moins de 15 min depuis un actif existant,
     sans tournage ni outil payant. Contre l'arrêt de publication.
+  - `bmf-cinema-tissu` — grammaire de prise de vue du bazin glacé au téléphone (lumière rasante,
+    réglages à verrouiller, 6 plans canoniques). Gratuit, aucun connecteur. À lire avant tout
+    tournage de tissu.
+  - `bmf-note-avant-publication` — note une vidéo finie avec le Virality Predictor de Higgsfield
+    (payant : vérifier `balance` et annoncer avant), puis renvoie chaque défaut vers la skill qui
+    le corrige. Repli gratuit : `tiktok-boost-bazin`.
+  - `bmf-moteurs-video` — aiguille vers Higgsfield / Descript / OpusClip / Invideo **seulement**
+    quand aucune skill locale gratuite ne suffit. Devis obligatoire avant génération
+    (`estimate_video_cost` → `quote_ref`), et `use_unlim` laissé vide pour que le serveur pose la
+    question des générations gratuites avant toute dépense.
 - **Cost disclosure:** Always present credit totals as **estimates** — Arcads has no billing endpoint. Tell the user to confirm exact pricing in the Arcads platform.
 - **Logging:** Log every generation call to `logs/arcads-api.jsonl`.
 - **Sans clé Arcads :** l'API Arcads est payante. Pour les créas **image** uniquement, `./scripts/generate-image-ad-gemini.py` rejoue la bibliothèque de 37 templates (`shared/skills/image-ad-prompting/prompting/prompt-library.md`) sur l'API Gemini avec `GOOGLE_API_KEY` (quota gratuit). Mêmes garde-fous que les skills Arcads. Aucune route gratuite n'existe pour la vidéo — ne pas en promettre une.
