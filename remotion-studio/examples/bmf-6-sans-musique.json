@@ -1,0 +1,37 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.35,
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 3.0,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.14,
+      "volume": 1
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base2.mp4",
+      "durationInSeconds": 3.0,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.14,
+      "volume": 1
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base3.mp4",
+      "durationInSeconds": 3.0,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.14,
+      "volume": 1
+    }
+  ],
+  "captions": []
+}

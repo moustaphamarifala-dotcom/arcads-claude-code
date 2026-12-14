@@ -1,0 +1,153 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.3,
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo/vo2_reflet.mp3",
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base3.mp4",
+      "durationInSeconds": 2.2,
+      "videoStartFrom": 0.5,
+      "zoomTo": 1.1,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/slow3.mp4",
+      "durationInSeconds": 3.0,
+      "videoStartFrom": 0.3,
+      "zoomTo": 1.04,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base2.mp4",
+      "durationInSeconds": 1.4,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 1.4,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 1.92,
+      "text": "Attends que la lumière passe dessus.",
+      "words": [
+        {
+          "text": "Attends",
+          "start": 0,
+          "end": 0.32
+        },
+        {
+          "text": "que",
+          "start": 0.4,
+          "end": 0.48
+        },
+        {
+          "text": "la",
+          "start": 0.52,
+          "end": 0.56
+        },
+        {
+          "text": "lumière",
+          "start": 0.64,
+          "end": 0.96
+        },
+        {
+          "text": "passe",
+          "start": 1.013,
+          "end": 1.12
+        },
+        {
+          "text": "dessus.",
+          "start": 1.2,
+          "end": 1.92
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "end": 3.68,
+      "text": "Ça, c'est un vrai Bazin.",
+      "words": [
+        {
+          "text": "Ça,",
+          "start": 2,
+          "end": 2.32
+        },
+        {
+          "text": "c'est",
+          "start": 2.36,
+          "end": 2.48
+        },
+        {
+          "text": "un",
+          "start": 2.56,
+          "end": 2.72
+        },
+        {
+          "text": "vrai",
+          "start": 2.76,
+          "end": 2.96
+        },
+        {
+          "text": "Bazin.",
+          "start": 3,
+          "end": 3.68
+        }
+      ]
+    },
+    {
+      "start": 3.72,
+      "end": 5.28,
+      "text": "Un faux ne fait jamais ça.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 3.72,
+          "end": 3.76
+        },
+        {
+          "text": "faux",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "text": "ne",
+          "start": 4.16,
+          "end": 4.24
+        },
+        {
+          "text": "fait",
+          "start": 4.36,
+          "end": 4.48
+        },
+        {
+          "text": "jamais",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "text": "ça.",
+          "start": 4.88,
+          "end": 5.28
+        }
+      ]
+    }
+  ]
+}

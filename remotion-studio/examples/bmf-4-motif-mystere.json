@@ -1,0 +1,187 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.3,
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo/vo4_motif.mp3",
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/macro1.mp4",
+      "durationInSeconds": 3.4,
+      "videoStartFrom": 0.2,
+      "zoomTo": 1.05,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 2.16,
+      "videoStartFrom": 1.0,
+      "zoomTo": 1.1,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base2.mp4",
+      "durationInSeconds": 1.34,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base3.mp4",
+      "durationInSeconds": 3.1,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.08,
+      "volume": 0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.28,
+      "text": "Tu reconnais ce Bazin rien qu'au motif ?",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "reconnais",
+          "start": 0.24,
+          "end": 0.56
+        },
+        {
+          "text": "ce",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "text": "Bazin",
+          "start": 0.8,
+          "end": 1.04
+        },
+        {
+          "text": "rien",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "text": "qu'au",
+          "start": 1.32,
+          "end": 1.44
+        },
+        {
+          "text": "motif ?",
+          "start": 1.56,
+          "end": 2.28
+        }
+      ]
+    },
+    {
+      "start": 2.32,
+      "end": 3.2,
+      "text": "Regarde bien.",
+      "words": [
+        {
+          "text": "Regarde",
+          "start": 2.32,
+          "end": 2.64
+        },
+        {
+          "text": "bien.",
+          "start": 2.72,
+          "end": 3.2
+        }
+      ]
+    },
+    {
+      "start": 3.44,
+      "end": 5.52,
+      "text": "Losanges, et petits points.",
+      "words": [
+        {
+          "text": "Losanges,",
+          "start": 3.44,
+          "end": 4.24
+        },
+        {
+          "text": "et",
+          "start": 4.4,
+          "end": 4.48
+        },
+        {
+          "text": "petits",
+          "start": 4.64,
+          "end": 4.88
+        },
+        {
+          "text": "points.",
+          "start": 4.96,
+          "end": 5.52
+        }
+      ]
+    },
+    {
+      "start": 5.56,
+      "end": 6.8,
+      "text": "Et voilà les deux autres.",
+      "words": [
+        {
+          "text": "Et",
+          "start": 5.56,
+          "end": 5.6
+        },
+        {
+          "text": "voilà",
+          "start": 5.68,
+          "end": 5.92
+        },
+        {
+          "text": "les",
+          "start": 5.96,
+          "end": 6
+        },
+        {
+          "text": "deux",
+          "start": 6.08,
+          "end": 6.16
+        },
+        {
+          "text": "autres.",
+          "start": 6.24,
+          "end": 6.8
+        }
+      ]
+    },
+    {
+      "start": 6.88,
+      "end": 7.76,
+      "text": "Tu avais trouvé ?",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 6.88,
+          "end": 6.96
+        },
+        {
+          "text": "avais",
+          "start": 7,
+          "end": 7.12
+        },
+        {
+          "text": "trouvé ?",
+          "start": 7.2,
+          "end": 7.76
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.3,
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo/vo7_couturier.mp3",
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 2.9,
+      "videoStartFrom": 1.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base2.mp4",
+      "durationInSeconds": 2.7,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base3.mp4",
+      "durationInSeconds": 2.9,
+      "videoStartFrom": 1.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/tri.mp4",
+      "durationInSeconds": 3.5,
+      "videoStartFrom": 0.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.48,
+      "text": "Grand boubou, robe, ou ensemble ?",
+      "words": [
+        {
+          "text": "Grand",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "boubou,",
+          "start": 0.28,
+          "end": 0.96
+        },
+        {
+          "text": "robe,",
+          "start": 1.04,
+          "end": 1.52
+        },
+        {
+          "text": "ou",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "text": "ensemble ?",
+          "start": 1.92,
+          "end": 2.48
+        }
+      ]
+    },
+    {
+      "start": 2.64,
+      "end": 4.08,
+      "text": "Avec ce Bazin-là, tu fais quoi ?",
+      "words": [
+        {
+          "text": "Avec",
+          "start": 2.64,
+          "end": 2.8
+        },
+        {
+          "text": "ce",
+          "start": 2.88,
+          "end": 2.96
+        },
+        {
+          "text": "Bazin-là,",
+          "start": 3,
+          "end": 3.52
+        },
+        {
+          "text": "tu",
+          "start": 3.56,
+          "end": 3.6
+        },
+        {
+          "text": "fais",
+          "start": 3.68,
+          "end": 3.76
+        },
+        {
+          "text": "quoi ?",
+          "start": 3.84,
+          "end": 4.08
+        }
+      ]
+    },
+    {
+      "start": 4.56,
+      "end": 5.6,
+      "text": "Dis-moi en commentaire,",
+      "words": [
+        {
+          "text": "Dis-moi",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "text": "en",
+          "start": 4.84,
+          "end": 4.88
+        },
+        {
+          "text": "commentaire,",
+          "start": 5.04,
+          "end": 5.6
+        }
+      ]
+    },
+    {
+      "start": 5.64,
+      "end": 7.52,
+      "text": "et je te dis combien de yards il te faut.",
+      "words": [
+        {
+          "text": "et",
+          "start": 5.64,
+          "end": 5.68
+        },
+        {
+          "text": "je",
+          "start": 5.72,
+          "end": 5.76
+        },
+        {
+          "text": "te",
+          "start": 5.8,
+          "end": 5.84
+        },
+        {
+          "text": "dis",
+          "start": 5.92,
+          "end": 6
+        },
+        {
+          "text": "combien",
+          "start": 6.08,
+          "end": 6.32
+        },
+        {
+          "text": "de",
+          "start": 6.4,
+          "end": 6.48
+        },
+        {
+          "text": "yards",
+          "start": 6.6,
+          "end": 6.72
+        },
+        {
+          "text": "il",
+          "start": 6.8,
+          "end": 6.88
+        },
+        {
+          "text": "te",
+          "start": 6.96,
+          "end": 7.04
+        },
+        {
+          "text": "faut.",
+          "start": 7.08,
+          "end": 7.52
+        }
+      ]
+    }
+  ]
+}

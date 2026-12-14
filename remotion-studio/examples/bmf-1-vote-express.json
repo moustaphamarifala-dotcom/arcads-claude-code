@@ -1,0 +1,204 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.15,
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo/vo1_vote.mp3",
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/tri.mp4",
+      "durationInSeconds": 2.9,
+      "videoStartFrom": 0.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 0.88,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.08,
+      "volume": 0,
+      "badge": {
+        "text": "1",
+        "side": "right"
+      }
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base2.mp4",
+      "durationInSeconds": 0.88,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.08,
+      "volume": 0,
+      "badge": {
+        "text": "2",
+        "side": "right"
+      }
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base3.mp4",
+      "durationInSeconds": 0.8,
+      "videoStartFrom": 2.0,
+      "zoomTo": 1.08,
+      "volume": 0,
+      "badge": {
+        "text": "3",
+        "side": "right"
+      }
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/tri.mp4",
+      "durationInSeconds": 3.54,
+      "videoStartFrom": 0.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 2.88,
+      "text": "Trois Bazins. Un seul va partir aujourd'hui.",
+      "words": [
+        {
+          "text": "Trois",
+          "start": 0,
+          "end": 0.24
+        },
+        {
+          "text": "Bazins.",
+          "start": 0.32,
+          "end": 1.04
+        },
+        {
+          "text": "Un",
+          "start": 1.08,
+          "end": 1.12
+        },
+        {
+          "text": "seul",
+          "start": 1.28,
+          "end": 1.52
+        },
+        {
+          "text": "va",
+          "start": 1.6,
+          "end": 1.68
+        },
+        {
+          "text": "partir",
+          "start": 1.8,
+          "end": 2
+        },
+        {
+          "text": "aujourd'hui.",
+          "start": 2.08,
+          "end": 2.88
+        }
+      ]
+    },
+    {
+      "start": 2.96,
+      "end": 3.76,
+      "text": "Le un.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 2.96,
+          "end": 3.04
+        },
+        {
+          "text": "un.",
+          "start": 3.2,
+          "end": 3.76
+        }
+      ]
+    },
+    {
+      "start": 3.8,
+      "end": 4.64,
+      "text": "Le deux.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 3.8,
+          "end": 3.84
+        },
+        {
+          "text": "deux.",
+          "start": 4,
+          "end": 4.64
+        }
+      ]
+    },
+    {
+      "start": 4.68,
+      "end": 5.44,
+      "text": "Le trois.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 4.68,
+          "end": 4.72
+        },
+        {
+          "text": "trois.",
+          "start": 4.8,
+          "end": 5.44
+        }
+      ]
+    },
+    {
+      "start": 5.48,
+      "end": 6.533,
+      "text": "Tu prends lequel ?",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 5.48,
+          "end": 5.52
+        },
+        {
+          "text": "prends",
+          "start": 5.6,
+          "end": 5.72
+        },
+        {
+          "text": "lequel ?",
+          "start": 5.76,
+          "end": 6.533
+        }
+      ]
+    },
+    {
+      "start": 6.587,
+      "end": 7.68,
+      "text": "Dis-le en commentaire.",
+      "words": [
+        {
+          "text": "Dis-le",
+          "start": 6.587,
+          "end": 6.8
+        },
+        {
+          "text": "en",
+          "start": 6.84,
+          "end": 6.88
+        },
+        {
+          "text": "commentaire.",
+          "start": 6.96,
+          "end": 7.68
+        }
+      ]
+    }
+  ]
+}

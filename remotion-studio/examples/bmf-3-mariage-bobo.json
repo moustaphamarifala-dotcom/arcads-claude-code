@@ -1,0 +1,245 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.3,
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo/vo3_mariage.mp3",
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/tri.mp4",
+      "durationInSeconds": 3.04,
+      "videoStartFrom": 0.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 2.46,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base2.mp4",
+      "durationInSeconds": 2.14,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base3.mp4",
+      "durationInSeconds": 2.08,
+      "videoStartFrom": 1.5,
+      "zoomTo": 1.08,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/tri.mp4",
+      "durationInSeconds": 2.28,
+      "videoStartFrom": 0.0,
+      "zoomTo": 1.08,
+      "volume": 0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3,
+      "text": "Mariage samedi à Bobo. Tu fais coudre lequel ?",
+      "words": [
+        {
+          "text": "Mariage",
+          "start": 0,
+          "end": 0.48
+        },
+        {
+          "text": "samedi",
+          "start": 0.56,
+          "end": 0.88
+        },
+        {
+          "text": "à",
+          "start": 0.96,
+          "end": 1
+        },
+        {
+          "text": "Bobo.",
+          "start": 1.04,
+          "end": 1.44
+        },
+        {
+          "text": "Tu",
+          "start": 1.68,
+          "end": 1.76
+        },
+        {
+          "text": "fais",
+          "start": 1.8,
+          "end": 1.92
+        },
+        {
+          "text": "coudre",
+          "start": 1.973,
+          "end": 2.16
+        },
+        {
+          "text": "lequel ?",
+          "start": 2.24,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "start": 3.04,
+      "end": 5.12,
+      "text": "Le vert menthe, pour être vue sans crier.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 3.04,
+          "end": 3.12
+        },
+        {
+          "text": "vert",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "text": "menthe,",
+          "start": 3.44,
+          "end": 3.92
+        },
+        {
+          "text": "pour",
+          "start": 4,
+          "end": 4.08
+        },
+        {
+          "text": "être",
+          "start": 4.2,
+          "end": 4.32
+        },
+        {
+          "text": "vue",
+          "start": 4.4,
+          "end": 4.48
+        },
+        {
+          "text": "sans",
+          "start": 4.56,
+          "end": 4.72
+        },
+        {
+          "text": "crier.",
+          "start": 4.84,
+          "end": 5.12
+        }
+      ]
+    },
+    {
+      "start": 5.52,
+      "end": 7.6,
+      "text": "L'olive, pour le chic discret.",
+      "words": [
+        {
+          "text": "L'olive,",
+          "start": 5.52,
+          "end": 6.16
+        },
+        {
+          "text": "pour",
+          "start": 6.24,
+          "end": 6.32
+        },
+        {
+          "text": "le",
+          "start": 6.36,
+          "end": 6.4
+        },
+        {
+          "text": "chic",
+          "start": 6.48,
+          "end": 6.72
+        },
+        {
+          "text": "discret.",
+          "start": 6.84,
+          "end": 7.6
+        }
+      ]
+    },
+    {
+      "start": 7.64,
+      "end": 9.68,
+      "text": "Le turquoise, pour qu'on se retourne.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 7.64,
+          "end": 7.68
+        },
+        {
+          "text": "turquoise,",
+          "start": 7.76,
+          "end": 8.48
+        },
+        {
+          "text": "pour",
+          "start": 8.52,
+          "end": 8.56
+        },
+        {
+          "text": "qu'on",
+          "start": 8.6,
+          "end": 8.72
+        },
+        {
+          "text": "se",
+          "start": 8.76,
+          "end": 8.8
+        },
+        {
+          "text": "retourne.",
+          "start": 8.92,
+          "end": 9.68
+        }
+      ]
+    },
+    {
+      "start": 9.76,
+      "end": 11.12,
+      "text": "Ton numéro en commentaire.",
+      "words": [
+        {
+          "text": "Ton",
+          "start": 9.76,
+          "end": 9.84
+        },
+        {
+          "text": "numéro",
+          "start": 9.92,
+          "end": 10.16
+        },
+        {
+          "text": "en",
+          "start": 10.24,
+          "end": 10.32
+        },
+        {
+          "text": "commentaire.",
+          "start": 10.48,
+          "end": 11.12
+        }
+      ]
+    }
+  ]
+}

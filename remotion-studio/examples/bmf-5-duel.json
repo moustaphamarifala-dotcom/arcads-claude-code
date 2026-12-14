@@ -1,0 +1,166 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "showVignette": true,
+  "transitionSeconds": 0.25,
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo/vo5_duel.mp3",
+  "shots": [
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/duo.mp4",
+      "durationInSeconds": 5.6,
+      "videoStartFrom": 0.0,
+      "zoomTo": 1.05,
+      "volume": 0
+    },
+    {
+      "type": "video",
+      "src": "/tmp/claude-0/s/518387641815/scratchpad/clips/base1.mp4",
+      "durationInSeconds": 4.4,
+      "videoStartFrom": 1.0,
+      "zoomTo": 1.12,
+      "volume": 0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 0.88,
+      "text": "Le duel.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0,
+          "end": 0.16
+        },
+        {
+          "text": "duel.",
+          "start": 0.24,
+          "end": 0.88
+        }
+      ]
+    },
+    {
+      "start": 1.12,
+      "end": 2.8,
+      "text": "Vert olive contre turquoise.",
+      "words": [
+        {
+          "text": "Vert",
+          "start": 1.12,
+          "end": 1.36
+        },
+        {
+          "text": "olive",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "text": "contre",
+          "start": 1.76,
+          "end": 2
+        },
+        {
+          "text": "turquoise.",
+          "start": 2.08,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "start": 2.96,
+      "end": 4.48,
+      "text": "Lequel reste en finale ?",
+      "words": [
+        {
+          "text": "Lequel",
+          "start": 2.96,
+          "end": 3.28
+        },
+        {
+          "text": "reste",
+          "start": 3.4,
+          "end": 3.52
+        },
+        {
+          "text": "en",
+          "start": 3.56,
+          "end": 3.6
+        },
+        {
+          "text": "finale ?",
+          "start": 3.68,
+          "end": 4.48
+        }
+      ]
+    },
+    {
+      "start": 4.56,
+      "end": 6.4,
+      "text": "Et attends, il y a un troisième.",
+      "words": [
+        {
+          "text": "Et",
+          "start": 4.56,
+          "end": 4.64
+        },
+        {
+          "text": "attends,",
+          "start": 4.72,
+          "end": 5.28
+        },
+        {
+          "text": "il",
+          "start": 5.36,
+          "end": 5.44
+        },
+        {
+          "text": "y",
+          "start": 5.46,
+          "end": 5.48
+        },
+        {
+          "text": "a",
+          "start": 5.5,
+          "end": 5.52
+        },
+        {
+          "text": "un",
+          "start": 5.56,
+          "end": 5.6
+        },
+        {
+          "text": "troisième.",
+          "start": 5.68,
+          "end": 6.4
+        }
+      ]
+    },
+    {
+      "start": 6.48,
+      "end": 7.52,
+      "text": "Vote en commentaire.",
+      "words": [
+        {
+          "text": "Vote",
+          "start": 6.48,
+          "end": 6.64
+        },
+        {
+          "text": "en",
+          "start": 6.68,
+          "end": 6.72
+        },
+        {
+          "text": "commentaire.",
+          "start": 6.8,
+          "end": 7.52
+        }
+      ]
+    }
+  ]
+}
