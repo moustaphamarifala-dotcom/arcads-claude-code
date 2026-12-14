@@ -9,7 +9,29 @@ const fs = require('fs');
 const path = require('path');
 const {execFileSync} = require('child_process');
 
-const CHROME = '/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell';
+// Resolve the headless Chromium shipped with the image. Its versioned folder
+// changes when the image is rebuilt, so discover it instead of hard-coding one.
+const findChrome = () => {
+	if (process.env.REMOTION_CHROME) return process.env.REMOTION_CHROME;
+	const candidates = [];
+	const root = '/opt/pw-browsers';
+	for (const dir of fs.existsSync(root) ? fs.readdirSync(root) : []) {
+		if (!dir.startsWith('chromium')) continue;
+		candidates.push(
+			path.join(root, dir, 'chrome-linux', 'headless_shell'),
+			path.join(root, dir, 'chrome-linux64', 'headless_shell'),
+			path.join(root, dir, 'chrome-linux64', 'chrome'),
+			path.join(root, dir, 'chrome-linux', 'chrome')
+		);
+	}
+	// Prefer a headless_shell build, then any chrome binary.
+	const shell = candidates.find((c) => c.endsWith('headless_shell') && fs.existsSync(c));
+	if (shell) return shell;
+	const chrome = candidates.find((c) => fs.existsSync(c));
+	if (chrome) return chrome;
+	throw new Error('No Chromium binary found under /opt/pw-browsers (set REMOTION_CHROME)');
+};
+const CHROME = findChrome();
 
 // Aspect ratios the composition can render at. Banner/captions are anchored
 // to the top/bottom edges (not the canvas center), so they stay correctly
@@ -50,6 +72,8 @@ if (spec.audioFile) {
 
 // Copy shot media (photo or video)
 (spec.shots || []).forEach((s, i) => {
+	// Gradient shots are drawn by the composition itself — no media to copy.
+	if (s.type === 'gradient') return;
 	if (s.type === 'video') {
 		s.src = copyIntoPublic(s.src, `shot${i}`);
 	} else {

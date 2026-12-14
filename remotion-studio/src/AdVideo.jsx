@@ -138,13 +138,70 @@ const Vignette = () => (
 );
 
 // ───────────────────────── Title overlay (product style) ─────────────────────────
-const TitleOverlay = ({title, subtitle, accent, durationInFrames}) => {
+// `placement` 'lower' (default) keeps the original panel above the caption bar,
+// for shots where footage fills the frame. 'center' puts the title in the empty
+// middle band instead — needed for text-led shots (gradient backgrounds), where
+// the lower panel would land on top of the captions and the frame would
+// otherwise read as empty.
+const TitleOverlay = ({title, subtitle, accent, durationInFrames, placement = 'lower'}) => {
 	const frame = useCurrentFrame();
 	const fadeIn = interpolate(frame, [0, 12], [0, 1], {extrapolateRight: 'clamp'});
 	const fadeOut = interpolate(frame, [durationInFrames - 12, durationInFrames], [1, 0], {
 		extrapolateLeft: 'clamp',
 	});
 	const opacity = Math.min(fadeIn, fadeOut);
+	// Slight rise on entrance so the card does not simply blink in.
+	const rise = interpolate(frame, [0, 16], [26, 0], {
+		extrapolateRight: 'clamp',
+		easing: Easing.out(Easing.cubic),
+	});
+
+	if (placement === 'center') {
+		return (
+			<div
+				style={{
+					position: 'absolute',
+					top: '40%',
+					left: 60,
+					right: 60,
+					transform: `translateY(calc(-50% + ${rise}px))`,
+					opacity,
+					textAlign: 'center',
+				}}
+			>
+				<div
+					style={{
+						fontFamily: 'Georgia, serif',
+						fontWeight: 900,
+						fontSize: 150,
+						lineHeight: 1.05,
+						color: accent,
+						textShadow: '0 6px 24px rgba(0,0,0,.65)',
+					}}
+				>
+					{title}
+				</div>
+				{subtitle ? (
+					<>
+						<div style={{width: 120, height: 5, background: accent, margin: '26px auto', opacity: 0.85}} />
+						<div
+							style={{
+								fontFamily: 'sans-serif',
+								fontWeight: 800,
+								fontSize: 58,
+								letterSpacing: 3,
+								color: '#fff',
+								textShadow: '0 3px 10px rgba(0,0,0,.6)',
+							}}
+						>
+							{subtitle}
+						</div>
+					</>
+				) : null}
+			</div>
+		);
+	}
+
 	return (
 		<div
 			style={{
@@ -317,6 +374,31 @@ const KaraokeCaptionBar = ({words, accent, fps, groupStart, highlight = []}) => 
 // The shot's Sequence starts `ovIn` frames before its nominal cut point so it
 // can fade in on top of the previous (still-visible) shot. `ovIn` is 0 for
 // the first shot, so this is a no-op there.
+// ───────────────────────── Gradient shot (no footage needed) ─────────────────────────
+// A branded animated background for text-led videos (explainers, price reveals,
+// "vrai vs faux"), so a shot can be authored without any photo or clip. The
+// gradient angle drifts and a soft gold glow travels across it, so the frame is
+// never static even with nothing but type on screen.
+const GradientShot = ({durationInFrames, dark, dark2, accent, glow = 0.35, drift = true}) => {
+	const frame = useCurrentFrame();
+	const p = durationInFrames > 1 ? frame / (durationInFrames - 1) : 0;
+	const angle = drift ? 160 + p * 40 : 180;
+	// Glow travels on a gentle diagonal across the frame.
+	const gx = 30 + p * 40;
+	const gy = 70 - p * 45;
+	const scale = 1 + p * 0.04;
+	return (
+		<AbsoluteFill style={{background: `linear-gradient(${angle}deg, ${dark} 0%, ${dark2} 100%)`, overflow: 'hidden'}}>
+			<AbsoluteFill
+				style={{
+					transform: `scale(${scale})`,
+					background: `radial-gradient(60% 45% at ${gx}% ${gy}%, ${accent}${Math.round(glow * 255).toString(16).padStart(2, '0')} 0%, transparent 70%)`,
+				}}
+			/>
+		</AbsoluteFill>
+	);
+};
+
 const ShotFade = ({ovIn, children}) => {
 	const frame = useCurrentFrame();
 	const opacity = ovIn > 0 ? interpolate(frame, [0, ovIn], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
@@ -455,7 +537,16 @@ const AdVideo = (props) => {
 		return (
 			<Sequence key={`shot-${i}`} from={seqStart} durationInFrames={seqDur}>
 				<ShotFade ovIn={ovIn}>
-					{s.type === 'video' ? (
+					{s.type === 'gradient' ? (
+						<GradientShot
+							durationInFrames={durationInFrames}
+							dark={s.dark ?? dark}
+							dark2={s.dark2 ?? dark2}
+							accent={s.accent ?? accent}
+							glow={s.glow}
+							drift={s.drift}
+						/>
+					) : s.type === 'video' ? (
 						<VideoShot
 							fps={fps}
 							src={s.src}
@@ -475,7 +566,13 @@ const AdVideo = (props) => {
 						/>
 					)}
 					{s.title ? (
-						<TitleOverlay title={s.title} subtitle={s.subtitle} accent={accent} durationInFrames={durationInFrames} />
+						<TitleOverlay
+							title={s.title}
+							subtitle={s.subtitle}
+							accent={accent}
+							durationInFrames={durationInFrames}
+							placement={s.titlePlacement ?? (s.type === 'gradient' ? 'center' : 'lower')}
+						/>
 					) : null}
 					{s.badge ? (
 						<Badge text={s.badge.text} accent={s.badge.accent ?? accent} dark={dark} side={s.badge.side ?? 'right'} />

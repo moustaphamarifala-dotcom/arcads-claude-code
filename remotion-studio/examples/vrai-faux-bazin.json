@@ -1,0 +1,492 @@
+{
+  "brand": "BAZIN MARI FALAH",
+  "accent": "#f5c542",
+  "dark": "#0c1130",
+  "dark2": "#1f2650",
+  "audioFile": "/tmp/claude-0/s/518387641815/scratchpad/vo_vrai_faux.mp3",
+  "tagline": "",
+  "ctaDurationInSeconds": 0,
+  "transitionSeconds": 0.3,
+  "showVignette": true,
+  "shots": [
+    {
+      "type": "gradient",
+      "durationInSeconds": 3.8,
+      "title": "90%",
+      "subtitle": "ACHÈTENT UN FAUX"
+    },
+    {
+      "type": "gradient",
+      "durationInSeconds": 6.15,
+      "title": "1",
+      "subtitle": "LA BRILLANCE"
+    },
+    {
+      "type": "gradient",
+      "durationInSeconds": 5.85,
+      "title": "2",
+      "subtitle": "LE TOUCHER"
+    },
+    {
+      "type": "gradient",
+      "durationInSeconds": 6.24,
+      "title": "3",
+      "subtitle": "LE LAVAGE"
+    },
+    {
+      "type": "gradient",
+      "durationInSeconds": 6.56,
+      "title": "QUE DU VRAI"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 3.44,
+      "text": "Quatre-vingt-dix pour cent des femmes achètent un faux Bazin sans le savoir.",
+      "words": [
+        {
+          "text": "Quatre-vingt-dix",
+          "start": 0,
+          "end": 0.56
+        },
+        {
+          "text": "pour",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "text": "cent",
+          "start": 0.8,
+          "end": 0.88
+        },
+        {
+          "text": "des",
+          "start": 0.96,
+          "end": 1.04
+        },
+        {
+          "text": "femmes",
+          "start": 1.12,
+          "end": 1.44
+        },
+        {
+          "text": "achètent",
+          "start": 1.56,
+          "end": 1.84
+        },
+        {
+          "text": "un",
+          "start": 1.88,
+          "end": 1.92
+        },
+        {
+          "text": "faux",
+          "start": 2,
+          "end": 2.16
+        },
+        {
+          "text": "Bazin",
+          "start": 2.2,
+          "end": 2.56
+        },
+        {
+          "text": "sans",
+          "start": 2.64,
+          "end": 2.8
+        },
+        {
+          "text": "le",
+          "start": 2.84,
+          "end": 2.88
+        },
+        {
+          "text": "savoir.",
+          "start": 3,
+          "end": 3.44
+        }
+      ]
+    },
+    {
+      "start": 3.84,
+      "end": 5.68,
+      "text": "Premier signe : la brillance.",
+      "words": [
+        {
+          "text": "Premier",
+          "start": 3.84,
+          "end": 4.08
+        },
+        {
+          "text": "signe :",
+          "start": 4.16,
+          "end": 4.853
+        },
+        {
+          "text": "la",
+          "start": 4.907,
+          "end": 4.96
+        },
+        {
+          "text": "brillance.",
+          "start": 5.04,
+          "end": 5.68
+        }
+      ]
+    },
+    {
+      "start": 6,
+      "end": 9.68,
+      "text": "Un vrai Getzner renvoie la lumière. Un faux reste mat.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 6,
+          "end": 6.08
+        },
+        {
+          "text": "vrai",
+          "start": 6.16,
+          "end": 6.32
+        },
+        {
+          "text": "Getzner",
+          "start": 6.44,
+          "end": 6.88
+        },
+        {
+          "text": "renvoie",
+          "start": 7.04,
+          "end": 7.36
+        },
+        {
+          "text": "la",
+          "start": 7.44,
+          "end": 7.52
+        },
+        {
+          "text": "lumière.",
+          "start": 7.56,
+          "end": 8.32
+        },
+        {
+          "text": "Un",
+          "start": 8.36,
+          "end": 8.4
+        },
+        {
+          "text": "faux",
+          "start": 8.56,
+          "end": 8.8
+        },
+        {
+          "text": "reste",
+          "start": 8.96,
+          "end": 9.2
+        },
+        {
+          "text": "mat.",
+          "start": 9.28,
+          "end": 9.68
+        }
+      ]
+    },
+    {
+      "start": 10.08,
+      "end": 12.08,
+      "text": "Deuxième signe : le toucher.",
+      "words": [
+        {
+          "text": "Deuxième",
+          "start": 10.08,
+          "end": 10.4
+        },
+        {
+          "text": "signe :",
+          "start": 10.48,
+          "end": 11.147
+        },
+        {
+          "text": "le",
+          "start": 11.173,
+          "end": 11.2
+        },
+        {
+          "text": "toucher.",
+          "start": 11.28,
+          "end": 12.08
+        }
+      ]
+    },
+    {
+      "start": 12.12,
+      "end": 15.76,
+      "text": "Le vrai Bazin est lourd, ferme, il craque sous les doigts.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 12.12,
+          "end": 12.16
+        },
+        {
+          "text": "vrai",
+          "start": 12.24,
+          "end": 12.4
+        },
+        {
+          "text": "Bazin",
+          "start": 12.44,
+          "end": 12.8
+        },
+        {
+          "text": "est",
+          "start": 12.88,
+          "end": 13.04
+        },
+        {
+          "text": "lourd,",
+          "start": 13.08,
+          "end": 13.68
+        },
+        {
+          "text": "ferme,",
+          "start": 13.76,
+          "end": 14.32
+        },
+        {
+          "text": "il",
+          "start": 14.44,
+          "end": 14.56
+        },
+        {
+          "text": "craque",
+          "start": 14.6,
+          "end": 14.88
+        },
+        {
+          "text": "sous",
+          "start": 14.92,
+          "end": 15.04
+        },
+        {
+          "text": "les",
+          "start": 15.08,
+          "end": 15.12
+        },
+        {
+          "text": "doigts.",
+          "start": 15.16,
+          "end": 15.76
+        }
+      ]
+    },
+    {
+      "start": 15.84,
+      "end": 17.84,
+      "text": "Troisième signe : le lavage.",
+      "words": [
+        {
+          "text": "Troisième",
+          "start": 15.84,
+          "end": 16.16
+        },
+        {
+          "text": "signe :",
+          "start": 16.24,
+          "end": 16.907
+        },
+        {
+          "text": "le",
+          "start": 16.933,
+          "end": 16.96
+        },
+        {
+          "text": "lavage.",
+          "start": 17.04,
+          "end": 17.84
+        }
+      ]
+    },
+    {
+      "start": 17.92,
+      "end": 22,
+      "text": "Après trois lavages, le faux perd sa couleur. Le vrai, jamais.",
+      "words": [
+        {
+          "text": "Après",
+          "start": 17.92,
+          "end": 18.16
+        },
+        {
+          "text": "trois",
+          "start": 18.2,
+          "end": 18.32
+        },
+        {
+          "text": "lavages,",
+          "start": 18.44,
+          "end": 18.96
+        },
+        {
+          "text": "le",
+          "start": 19.04,
+          "end": 19.12
+        },
+        {
+          "text": "faux",
+          "start": 19.2,
+          "end": 19.44
+        },
+        {
+          "text": "perd",
+          "start": 19.52,
+          "end": 19.68
+        },
+        {
+          "text": "sa",
+          "start": 19.76,
+          "end": 19.84
+        },
+        {
+          "text": "couleur.",
+          "start": 19.88,
+          "end": 20.56
+        },
+        {
+          "text": "Le",
+          "start": 20.6,
+          "end": 20.64
+        },
+        {
+          "text": "vrai,",
+          "start": 20.72,
+          "end": 21.28
+        },
+        {
+          "text": "jamais.",
+          "start": 21.4,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "start": 22.08,
+      "end": 24.72,
+      "text": "Chez Bazin Mari Falah, on ne vend que du vrai.",
+      "words": [
+        {
+          "text": "Chez",
+          "start": 22.08,
+          "end": 22.2
+        },
+        {
+          "text": "Bazin",
+          "start": 22.24,
+          "end": 22.48
+        },
+        {
+          "text": "Mari",
+          "start": 22.6,
+          "end": 22.72
+        },
+        {
+          "text": "Falah,",
+          "start": 22.76,
+          "end": 23.28
+        },
+        {
+          "text": "on",
+          "start": 23.36,
+          "end": 23.44
+        },
+        {
+          "text": "ne",
+          "start": 23.48,
+          "end": 23.52
+        },
+        {
+          "text": "vend",
+          "start": 23.6,
+          "end": 23.84
+        },
+        {
+          "text": "que",
+          "start": 23.92,
+          "end": 24
+        },
+        {
+          "text": "du",
+          "start": 24.04,
+          "end": 24.08
+        },
+        {
+          "text": "vrai.",
+          "start": 24.16,
+          "end": 24.72
+        }
+      ]
+    },
+    {
+      "start": 24.76,
+      "end": 28.32,
+      "text": "Dites-moi en commentaire : combien de faux Bazins vous avez déjà achetés ?",
+      "words": [
+        {
+          "text": "Dites-moi",
+          "start": 24.76,
+          "end": 25.04
+        },
+        {
+          "text": "en",
+          "start": 25.08,
+          "end": 25.12
+        },
+        {
+          "text": "commentaire :",
+          "start": 25.2,
+          "end": 26.08
+        },
+        {
+          "text": "combien",
+          "start": 26.16,
+          "end": 26.32
+        },
+        {
+          "text": "de",
+          "start": 26.4,
+          "end": 26.56
+        },
+        {
+          "text": "faux",
+          "start": 26.6,
+          "end": 26.72
+        },
+        {
+          "text": "Bazins",
+          "start": 26.76,
+          "end": 27.04
+        },
+        {
+          "text": "vous",
+          "start": 27.12,
+          "end": 27.2
+        },
+        {
+          "text": "avez",
+          "start": 27.32,
+          "end": 27.44
+        },
+        {
+          "text": "déjà",
+          "start": 27.52,
+          "end": 27.68
+        },
+        {
+          "text": "achetés ?",
+          "start": 27.76,
+          "end": 28.32
+        }
+      ]
+    }
+  ]
+}
